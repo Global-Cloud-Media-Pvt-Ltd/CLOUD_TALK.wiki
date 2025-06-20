@@ -61,7 +61,7 @@ tenant: {{tenant}}
 
 ## 📌 Notes
 
-- Replace `connect.cloudtelecom.lk`, `{{api-key}}`, and `{{tenant}}` with your actual values.
+- Replace `{{api-key}}`, and `{{tenant}}` with your actual values.
 - `start_date` and `end_date` should be in **Unix timestamp (seconds)** format.
 - Use `call_history=yes` to get the history of calls between specific extensions.
 
